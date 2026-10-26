@@ -1,5 +1,7 @@
 # Task Dashboard
 
+> **Archived on 26 October 2026.** This repository is retained for reference and is no longer maintained. No updates or support are planned.
+
 A task management application that allows users to create, organize, and filter tasks using a modern, responsive UI built with React.
 
 > **Note:** This application is intended for demonstration purposes only and is not meant for production use.
